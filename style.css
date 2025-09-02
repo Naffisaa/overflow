@@ -1,0 +1,36 @@
+.visible {
+    border: 2px solid black;
+    height: 75px;
+    width: 200px;
+    overflow: visible;
+    margin-bottom: 5rem;
+}
+.hidden {
+    border: 2px solid black;
+    height: 75px;
+    width: 200px;
+    overflow: hidden;
+    margin-bottom: 5rem;
+}
+.clip {
+    border: 2px solid black;
+    height: 75px;
+    width: 200px;
+    overflow: clip;
+    overflow-clip-margin: 10px;
+    margin-bottom: 5rem;
+}
+.scroll {
+    border: 2px solid black;
+    height: 75px;
+    width: 200px;
+    overflow: scroll;
+    margin-bottom: 5rem;
+}
+.auto {
+    border: 2px solid black;
+    height: 75px;
+    width: 200px;
+    overflow: auto;
+    margin-bottom: 5rem;
+}
